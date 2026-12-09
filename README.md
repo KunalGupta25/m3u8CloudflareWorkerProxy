@@ -1,3 +1,5 @@
+> **Repository attribution:** This repository is a GitHub fork of [Gratenes/m3u8CloudflareWorkerProxy](https://github.com/Gratenes/m3u8CloudflareWorkerProxy). The original application and upstream documentation belong to their respective contributors under the upstream license. Any account-specific changes should be identified separately in the commit history; this repository does not claim authorship of the upstream project.
+
 # m3u8 CloudflareWorker Proxy
 
 ## Install Method 1
